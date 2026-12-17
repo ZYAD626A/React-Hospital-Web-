@@ -1,6 +1,7 @@
 import Logo from "../common/Logo";
 import Button from "../common/Button";
- 
+import { Link } from "lucide-react";
+
 
 function Navbar() {
   
@@ -10,10 +11,10 @@ function Navbar() {
         <Logo />
 
         <div className="hidden items-center gap-8 text-sm font-semibold text-slate-600 md:flex">
-          <a href="#home">الرئيسية</a>
-          <a href="#services">خدماتنا</a>
-          <a href="#about">عن المستشفى</a>
-          <a href="#contact">تواصل معنا</a>
+          <Link to="#home">الرئيسية</Link>
+          <Link to="#services">خدماتنا</Link>
+          <Link to="#about">عن المستشفى</Link>
+          <Link to="#contact">تواصل معنا</Link>
         </div>
 
         <Button>تسجيل الدخول</Button>
