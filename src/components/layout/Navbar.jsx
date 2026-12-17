@@ -1,6 +1,6 @@
 import Logo from "../common/Logo";
 import Button from "../common/Button";
-import { Link } from "lucide-react";
+import { Link } from "react-router-dom";
 
 
 function Navbar() {
